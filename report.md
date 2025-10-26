@@ -1,6 +1,6 @@
 # Rubber Band Simulation Project
 
-**Author:** Huyen Ho  
+**Author:** Huyen Anh Do  
 
 ---
 
